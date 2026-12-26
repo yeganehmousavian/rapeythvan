@@ -1,0 +1,64 @@
+[
+  {
+    "id": "hist-forgetting",
+    "title": {
+      "fa": "تاریخِ فراموشی: آرشیو را از سکوت‌هایش بخوان",
+      "en": "Histories of Forgetting: Read the Archive by Its Silences"
+    },
+    "excerpt": {
+      "fa": "هر آرشیو با آنچه نگه داشته تعریف نمی‌شود؛ با آنچه حذف کرده هم شکل می‌گیرد. سکوت‌ها هم سند دارند.",
+      "en": "An archive is not defined only by what it keeps; it is also shaped by what it removes. Silences leave records too."
+    },
+    "claim": {
+      "fa": "هر آرشیو با آنچه نگه داشته تعریف نمی‌شود، بلکه با آنچه حذف کرده نیز شکل می‌گیرد.",
+      "en": "An archive is shaped not only by what it preserves but also by what it excludes."
+    },
+    "body": {
+      "fa": "معمولاً آرشیو را مثل یک انبار بی‌طرف تصور می‌کنیم: چیزی که هست را نگه می‌دارد و تمام. اما هر بایگانی انتخاب می‌کند. کاغذهایی دور ریخته می‌شوند، پرونده‌هایی بسته می‌مانند و نام بعضی افراد هرگز ثبت نمی‌شود. پرسش تاریخی مهم فقط این نیست که «چه چیزی مانده؟»، بلکه این است که «چه چیزی عمداً یا تصادفاً نمانده؟»\n\nسکوت آرشیو همیشه نتیجهٔ نابودی نیست. گاهی نتیجهٔ بی‌اهمیت شمردن است. وقتی زندگی روزمرهٔ مردم عادی، کار خانه یا گفتار شفاهی در سند نمی‌آید، این خودش یک تصمیم است، حتی اگر کسی آن را رسماً نگرفته باشد.\n\nبرای خواندن تاریخ فراموشی، باید سراغ حاشیه‌ها رفت: پانویس‌ها، اشتباه‌های تایپی، پرونده‌های ناقص و جاهایی که راوی مکث می‌کند. همان‌جا که سند ساکت است، اغلب مهم‌ترین پرسش‌ها پنهان‌اند.",
+      "en": "We usually imagine an archive as a neutral warehouse: it keeps what exists and that is all. But every archive makes selections. Papers are thrown away, files remain closed, and some names are never recorded. The important historical question is not only “What survived?” but also “What failed to survive, by design or by accident?”\n\nThe silence of an archive is not always the result of destruction. Sometimes it comes from being deemed unimportant. When ordinary life, domestic work, or oral speech never enters the record, that is itself a decision, even if nobody made it officially.\n\nTo read a history of forgetting, we have to go to the margins: footnotes, typos, incomplete files, and the places where a narrator pauses. Where the record falls silent, the most important questions are often hidden."
+    },
+    "collection": "historical",
+    "maturity": "seedling",
+    "tags": [
+      { "fa": "آرشیو", "en": "Archive" },
+      { "fa": "تاریخ‌نگاری", "en": "Historiography" },
+      { "fa": "حافظه", "en": "Memory" }
+    ],
+    "createdAt": "2026-09-08",
+    "updatedAt": "2026-11-11",
+    "readMinutes": 3,
+    "status": "published",
+    "links": ["lit-novel-archive", "hist-old-code"]
+  },
+  {
+    "id": "hist-old-code",
+    "title": {
+      "fa": "خواندن کد قدیمی به‌مثابه متن تاریخی",
+      "en": "Reading Old Code as a Historical Text"
+    },
+    "excerpt": {
+      "fa": "کد قدیمی فقط ناکارآمد نیست؛ سندی از تصمیم‌ها و محدودیت‌های زمانهٔ خودش است. کامنت‌ها و نام‌ها را مثل حاشیه‌نویسی تاریخی بخوان.",
+      "en": "Old code is not just inefficient; it is a document of its era's decisions and constraints. Read its comments and names like historical marginalia."
+    },
+    "claim": {
+      "fa": "کد قدیمی فقط ناکارآمدی نیست؛ سندی از تصمیم‌ها، محدودیت‌ها و ذهنِ زمانهٔ خودش است.",
+      "en": "Old code is not merely inefficiency; it is a record of the decisions, constraints, and mindset of its time."
+    },
+    "body": {
+      "fa": "وقتی به یک مخزن قدیمی نگاه می‌کنیم، اولین واکنش معمول این است: «چرا این‌قدر بد نوشته شده؟» اما این پرسش، گذشته را با معیار امروز می‌سنجد. پرسش تاریخی‌تر این است: «نویسنده در آن لحظه چه گزینه‌هایی داشت؟» شاید حافظه کم بود، شاید زبان محدودیت داشت، شاید مهلت تحویل نزدیک بود.\n\nنام متغیرها، کامنت‌های عصبانی و کدهای موقت، همه سندند. یک کامنت مثل «موقتاً اینجا بگذار تا بعد» می‌تواند ده سال زنده بماند و نشان دهد تصمیم‌های کوچک چطور به ساختار تبدیل می‌شوند. تاریخ کامیت‌ها هم فقط لیست تغییرات نیست؛ ثبتِ استدلال‌هایی است که در آن زمان معتبر به نظر می‌رسیدند.\n\nاگر کد را متن تاریخی بخوانیم، نگهداری نرم‌افزار عوض می‌شود. پیش از بازنویسی، می‌پرسیم چه چیزی را باید حفظ کنیم و چه چیزی را فقط از سر عادت حمل می‌کنیم. گاهی یک تابع قدیمی، تنها شاهد یک محدودیت فراموش‌شده است.",
+      "en": "When we look at an old repository, our first reaction is often: “Why is this written so badly?” But that question judges the past by today's standards. A more historical question is: “What options did the author have at that moment?” Maybe memory was tight, the language had limits, or a deadline was close.\n\nVariable names, angry comments, and temporary hacks are all documents. A comment like “put this here for now” can survive for ten years and show how small decisions become structure. Commit history is not just a list of changes; it records the arguments that seemed valid at the time.\n\nIf we read code as a historical text, maintenance changes. Before rewriting, we ask what must be preserved and what we are carrying only out of habit. Sometimes an old function is the last witness to a forgotten constraint."
+    },
+    "collection": "historical",
+    "maturity": "seed",
+    "tags": [
+      { "fa": "تاریخ نرم‌افزار", "en": "Software history" },
+      { "fa": "تبارشناسی", "en": "Provenance" },
+      { "fa": "خوانش", "en": "Reading" }
+    ],
+    "createdAt": "2026-12-05",
+    "updatedAt": "2026-12-12",
+    "readMinutes": 3,
+    "status": "published",
+    "links": ["prog-graph", "hist-forgetting"]
+  }
+]

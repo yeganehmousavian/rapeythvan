@@ -1,0 +1,76 @@
+{
+  "brand": "Rapeythvan",
+  "name": {
+    "fa": "یگانه موسویان",
+    "en": "Yeganeh Mousavian"
+  },
+  "nameLatin": "YEGANEH MOUSAVIAN",
+  "role": {
+    "fa": "دانشجوی علوم کامپیوتر / پژوهشگر میان‌رشته‌ای",
+    "en": "Computer Science Student / Interdisciplinary Researcher"
+  },
+  "bio": {
+    "fa": "متولد ۱۳۸۵ (۲۰۰۶). دانشجوی علوم کامپیوتر با تمرکز بر پژوهش میان‌رشته‌ای؛ از الگوریتم و هوش مصنوعی تا فلسفه، ادبیات و تاریخ. اینجا یادداشت‌ها را نگه می‌دارم، به هم پیوند می‌دهم و از دل آن‌ها طرح مقاله می‌سازم.",
+    "en": "Born 2006 (1385 SH). A computer science student focused on interdisciplinary research — from algorithms and artificial intelligence to philosophy, literature, and history. This is where I keep notes, link them together, and turn them into paper outlines."
+  },
+  "birth": {
+    "fa": "۱۳۸۵ / ۲۰۰۶",
+    "en": "2006 / 1385 SH"
+  },
+  "focus": [
+    {
+      "fa": "پژوهش میان‌رشته‌ای",
+      "en": "Interdisciplinary research"
+    },
+    {
+      "fa": "هوش مصنوعی",
+      "en": "Artificial intelligence"
+    },
+    {
+      "fa": "نوشتن و تحلیل",
+      "en": "Writing & critique"
+    }
+  ],
+  "socials": [
+    {
+      "id": "email",
+      "label": "Email",
+      "handle": "yeganehmousavian6@gmail.com",
+      "href": "mailto:yeganehmousavian6@gmail.com",
+      "note": {
+        "fa": "برای گفت‌وگوی پژوهشی، همکاری و نقد جدی",
+        "en": "For research conversations, collaboration, and careful critique"
+      }
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/yeganeh-mousavian",
+      "href": "https://www.linkedin.com/in/yeganeh-mousavian-841521379/",
+      "note": {
+        "fa": "مسیر دانشگاهی و حرفه‌ای",
+        "en": "Academic and professional path"
+      }
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "yeganehmousavian",
+      "href": "https://github.com/yeganehmousavian",
+      "note": {
+        "fa": "کدها، ابزارها و پروژه‌های در صف ساخت",
+        "en": "Code, tools, and queued projects"
+      }
+    },
+    {
+      "id": "telegram",
+      "label": "Telegram",
+      "handle": "@Rapeythvan",
+      "href": "https://t.me/Rapeythvan",
+      "note": {
+        "fa": "پیام کوتاه و ارتباط مستقیم",
+        "en": "Short messages and direct contact"
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+node_modules
+dist
+.preview
+*.local
+.DS_Store
+*.zip
+public/images/Gemini_Generated_Image_*.jpeg

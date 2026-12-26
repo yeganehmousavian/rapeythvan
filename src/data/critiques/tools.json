@@ -1,0 +1,86 @@
+[
+  {
+    "id": "crit-obsidian",
+    "title": { "fa": "ابسیدین (Obsidian)", "en": "Obsidian" },
+    "creator": "Obsidian",
+    "year": "2020",
+    "kind": "software",
+    "rating": 4,
+    "status": "published",
+    "lenses": [
+      { "fa": "ابزارهای فکر", "en": "Tools for thought" },
+      { "fa": "محلی‌بودن داده", "en": "Local-first" },
+      { "fa": "چگالی پیوند", "en": "Link density" }
+    ],
+    "verdict": {
+      "fa": "گراف فقط به اندازهٔ جمله‌های پشتش معنا دارد.",
+      "en": "Its graph is only as meaningful as the sentences behind it."
+    },
+    "analysis": {
+      "fa": "ابسیدین یادداشت‌ها را به فایل‌های سادهٔ متنی تبدیل می‌کند که روی دستگاه خودت می‌مانند. همین سادگی بزرگ‌ترین مزیت آن است: داده قفل نیست و هر ابزار دیگری هم می‌تواند آن را بخواند. نمای گراف و پیوندهای دوطرفه به تو اجازه می‌دهند ساختار فکرت را ببینی.\n\nخطر ابسیدین هم از همان‌جاست که جذاب است. گراف زیبا می‌تواند تو را به جمع‌کردن پیوند به‌جای ساختن استدلال وسوسه کند. ابزار خوب است، اما باغ دانش با تعداد گره‌ها رشد نمی‌کند؛ با جمله‌هایی رشد می‌کند که ارزش پیوند دادن دارند.",
+      "en": "Obsidian turns notes into plain text files that stay on your own device. That simplicity is its biggest advantage: the data is not locked in, and any other tool can read it. The graph view and backlinks let you see the structure of your thinking.\n\nThe risk begins where the appeal does. A beautiful graph can tempt you to collect links instead of building arguments. The tool is good, but a knowledge garden does not grow by adding nodes; it grows through sentences worth linking."
+    },
+    "takeaways": [
+      { "fa": "مالکیت فایل‌های متنی ساده، استقلال بلندمدت می‌آورد.", "en": "Plain-text ownership provides long-term independence." },
+      { "fa": "نمای گراف برای کشف الگوست، نه برای اثبات اهمیت.", "en": "The graph view is for discovering patterns, not proving importance." },
+      { "fa": "پیوند بدون جملهٔ توضیحی، فقط شلوغی است.", "en": "A link without an explanatory sentence is just clutter." }
+    ],
+    "noteIds": ["prog-graph", "prog-compression"]
+  },
+  {
+    "id": "crit-git",
+    "title": { "fa": "گیت (Git)", "en": "Git" },
+    "creator": "Linus Torvalds",
+    "year": "2005",
+    "kind": "software",
+    "rating": 4.5,
+    "status": "published",
+    "lenses": [
+      { "fa": "تبارشناسی", "en": "Provenance" },
+      { "fa": "سیستم‌های توزیع‌شده", "en": "Distributed systems" },
+      { "fa": "سند تاریخی", "en": "Historical record" }
+    ],
+    "verdict": {
+      "fa": "تاریخ نسخه‌ها آرشیوی است که دکمهٔ diff دارد.",
+      "en": "A version history is an archive with a diff button."
+    },
+    "analysis": {
+      "fa": "گیت معمولاً به‌عنوان ابزار مدیریت کد آموزش داده می‌شود، اما در عمل یک آرشیو توزیع‌شده است. هر کامیت یک عکس فوری از وضعیت پروژه است که با هش، نویسنده، زمان و پیام به بقیه زنجیر شده. همین زنجیره باعث می‌شود بتوانیم بپرسیم یک خط کد از کجا آمده و چرا تغییر کرده.\n\nقدرت گیت در بازنویسی تاریخ هم هست: rebase و amend نشان می‌دهند که آرشیو همیشه دست‌نخورده نیست. این ویژگی برای تمیزکردن کار مفید است، اما یادآور می‌شود که هر تاریخِ ثبت‌شده می‌تواند ویرایش شود. سند بودن یک کامیت به صداقت نویسنده‌اش وابسته است.",
+      "en": "Git is usually taught as a code management tool, but in practice it is a distributed archive. Each commit is a snapshot of the project, chained to the others by hash, author, time, and message. That chain lets us ask where a line of code came from and why it changed.\n\nGit also has the power to rewrite history: rebase and amend show that an archive is not always untouched. This is useful for cleaning up work, but it reminds us that any recorded history can be edited. A commit's status as a document depends on its author's honesty."
+    },
+    "takeaways": [
+      { "fa": "پیام کامیت خوب، بخشی از خود تغییر است.", "en": "A good commit message is part of the change itself." },
+      { "fa": "تاریخ گیت هم مثل هر آرشیو، قابل ویرایش است.", "en": "Like any archive, Git history is editable." },
+      { "fa": "توزیع‌شدگی یعنی هیچ نسخهٔ مرکزی، تنها مرجع نیست.", "en": "Distribution means no single central copy is the only authority." }
+    ],
+    "noteIds": ["hist-old-code", "hist-forgetting"]
+  },
+  {
+    "id": "crit-babel",
+    "title": { "fa": "کتابخانهٔ بابل", "en": "The Library of Babel" },
+    "creator": "Jorge Luis Borges",
+    "year": "1941",
+    "kind": "book",
+    "rating": 5,
+    "status": "published",
+    "lenses": [
+      { "fa": "بی‌نهایت", "en": "Infinity" },
+      { "fa": "آرشیو", "en": "Archive" },
+      { "fa": "خواندن", "en": "Reading" }
+    ],
+    "verdict": {
+      "fa": "هر آرشیوی را کتاب‌هایی تسخیر کرده‌اند که جا نمی‌گیرند.",
+      "en": "Every archive is haunted by the books it cannot hold."
+    },
+    "analysis": {
+      "fa": "کتابخانه‌ای بی‌نهایت وجود دارد که در آن هر ترکیب ممکن از حروف، در یک جلد صحافی شده است. نتیجه طنزآمیز است: اگر همهٔ پاسخ‌ها در قفسه‌ها باشند، پیدا کردن پاسخ درست تقریباً ناممکن می‌شود. کتابخانه به‌جای دانش، سرگردانی تولید می‌کند.\n\nداستان بورخس را می‌توان دربارهٔ اینترنت هم خواند: وقتی همه‌چیز قابل ذخیره است، ارزش در انتخاب و ویرایش است. بایگان کسی نیست که همه‌چیز را نگه می‌دارد؛ کسی است که می‌داند چه چیزی را باید کنار بگذارد تا بقیه معنا پیدا کنند.",
+      "en": "There is an infinite library in which every possible combination of letters is bound in a volume. The result is ironic: if all answers are on the shelves, finding the right one becomes nearly impossible. The library produces wandering rather than knowledge.\n\nBorges's story can also be read about the internet: when everything can be stored, value lies in selection and editing. An archivist is not someone who keeps everything; an archivist knows what to set aside so the rest can mean something."
+    },
+    "takeaways": [
+      { "fa": "دسترسی بی‌نهایت به داده، به‌تنهایی به فهم تبدیل نمی‌شود.", "en": "Infinite access to data does not become understanding by itself." },
+      { "fa": "انتخاب و حذف، شرط معنادار شدن آرشیو است.", "en": "Selection and deletion are conditions for a meaningful archive." },
+      { "fa": "هر نظام دانش، درون مرزهای خودش زندانی است.", "en": "Every system of knowledge is imprisoned within its own boundaries." }
+    ],
+    "noteIds": ["lit-novel-archive", "hist-forgetting", "prog-graph"]
+  }
+]

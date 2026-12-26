@@ -1,0 +1,432 @@
+{
+  "meta": {
+    "cvHeadline": {
+      "fa": "علوم کامپیوتر — مسیر کارشناسی، با تمرکز پژوهشی میان‌رشته‌ای",
+      "en": "Computer Science — undergraduate track with an interdisciplinary research focus"
+    },
+    "cvSummary": {
+      "fa": "علاقهٔ اصلی من نشستن روی مرزهاست: جایی که الگوریتم به روایت، هوش مصنوعی به اخلاق و یادداشت به مقاله تبدیل می‌شود. این پرونده زنده است و همراه با پیشرفت کار به‌روز می‌شود.",
+      "en": "My main interest sits on borders: where an algorithm meets narrative, AI meets ethics, and a note becomes a paper. This record is alive and updates as the work develops."
+    },
+    "languages": {
+      "fa": "فارسی (زبان مادری) / انگلیسی (خوانش و نوشتار آکادمیک)",
+      "en": "Persian (native) / English (academic reading and writing)"
+    },
+    "degree": {
+      "fa": "کارشناسی علوم کامپیوتر — در حال تحصیل",
+      "en": "B.Sc. Computer Science — in progress"
+    }
+  },
+  "papers": [
+    {
+      "id": "paper-graph-garden",
+      "title": {
+        "fa": "گراف به‌مثابه باغ: چگالی پیوند و معرفت‌شناسی یادداشت‌ها",
+        "en": "The Graph as a Garden: Link Density and the Epistemology of Notes"
+      },
+      "abstract": {
+        "fa": "یادداشت‌های پیوندخورده فقط یک حافظهٔ بیرونی نیستند؛ ساختاری هستند که به ما اجازه می‌دهد الگوهای فکری خود را ببینیم. این مقالهٔ در حال نگارش، چگالی پیوند را به‌مثابه معیاری برای بلوغ اندیشه بررسی می‌کند و می‌پرسد چه زمانی یک شبکهٔ یادداشت به یک استدلال تبدیل می‌شود.",
+        "en": "Linked notes are more than an external memory; they are a structure that lets us see the patterns of our own thinking. This working paper examines link density as a measure of intellectual maturity and asks when a network of notes becomes an argument."
+      },
+      "year": "2026",
+      "domain": {
+        "fa": "سیستم‌های دانش",
+        "en": "Knowledge Systems"
+      },
+      "status": "Drafting",
+      "progress": 45,
+      "venue": {
+        "fa": "استودیوی سنتز — پیش‌نویس کاری",
+        "en": "Synthesis Studio — working draft"
+      },
+      "doi": null,
+      "pdf": null
+    },
+    {
+      "id": "paper-algorithmic-melancholy",
+      "title": {
+        "fa": "مالیخولیای الگوریتمی: خوانش ساختار روایت در متن ادبی",
+        "en": "Algorithmic Melancholy: Reading Narrative Structure in Literary Texts"
+      },
+      "abstract": {
+        "fa": "آیا می‌توان ساختار روایت را بدون فروکاستن اثر به داده خواند؟ این طرح پژوهش، ابزارهای محاسباتی را نه به‌جای خوانش نزدیک، بلکه به‌عنوان ذره‌بین برای دیدن تکرارها، سکوت‌ها و شکاف‌های متن به کار می‌گیرد.",
+        "en": "Can narrative structure be read computationally without reducing a work to data? This research outline uses computational tools not as a replacement for close reading, but as a lens for noticing repetition, silence, and gaps in a text."
+      },
+      "year": "2026",
+      "domain": {
+        "fa": "علوم انسانی محاسباتی",
+        "en": "Computational Humanities"
+      },
+      "status": "Outline",
+      "progress": 20,
+      "venue": {
+        "fa": "طرح پژوهش — در حال تدوین",
+        "en": "Research outline — in development"
+      },
+      "doi": null,
+      "pdf": null
+    },
+    {
+      "id": "paper-human-in-loop",
+      "title": {
+        "fa": "انسان در حلقه به‌مثابه یک عمل معرفتی",
+        "en": "Human-in-the-Loop as an Epistemic Practice"
+      },
+      "abstract": {
+        "fa": "«انسان در حلقه» معمولاً یک راهکار فنی برای اصلاح خروجی مدل‌ها تصور می‌شود. این مقاله پیشنهاد می‌کند آن را یک عمل معرفتی بخوانیم: جایی که مسئولیت، قضاوت و پرسش‌گری انسان بخشی از خود نظام می‌شود.",
+        "en": "“Human-in-the-loop” is usually imagined as a technical fix for model outputs. This paper proposes reading it as an epistemic practice: a point where human responsibility, judgment, and questioning become part of the system itself."
+      },
+      "year": "2026",
+      "domain": {
+        "fa": "اخلاق هوش مصنوعی",
+        "en": "AI Ethics"
+      },
+      "status": "Drafting",
+      "progress": 35,
+      "venue": {
+        "fa": "استودیوی سنتز — پیش‌نویس کاری",
+        "en": "Synthesis Studio — working draft"
+      },
+      "doi": null,
+      "pdf": null
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ach-cs-track",
+      "title": {
+        "fa": "مسیر کارشناسی علوم کامپیوتر",
+        "en": "Undergraduate track in Computer Science"
+      },
+      "organization": {
+        "fa": "مسیر دانشگاهی",
+        "en": "Academic path"
+      },
+      "year": {
+        "fa": "اکنون",
+        "en": "Present"
+      },
+      "summary": {
+        "fa": "ساختن بنیادی مستحکم در الگوریتم، برنامه‌نویسی و هوش مصنوعی، هم‌زمان با خواندن جدی و میان‌رشته‌ای در فلسفه، ادبیات و تاریخ.",
+        "en": "Building a rigorous foundation in algorithms, programming, and artificial intelligence alongside serious interdisciplinary reading in philosophy, literature, and history."
+      },
+      "status": "Active"
+    },
+    {
+      "id": "ach-archive",
+      "title": {
+        "fa": "بنیان‌گذار و ویراستار — آرشیو Rapeythvan",
+        "en": "Founder & editor — Rapeythvan Archive"
+      },
+      "organization": {
+        "fa": "پروژهٔ مستقل",
+        "en": "Independent project"
+      },
+      "year": {
+        "fa": "۲۰۲۶",
+        "en": "2026"
+      },
+      "summary": {
+        "fa": "طراحی و نگهداری یک آرشیو پژوهشی دوزبانه و استودیوی سنتز که یادداشت‌های پراکنده را به طرح مقاله تبدیل می‌کند.",
+        "en": "Designing and maintaining a bilingual research archive and synthesis studio that turns scattered notes into paper outlines."
+      },
+      "status": "Active"
+    },
+    {
+      "id": "ach-working-paper",
+      "title": {
+        "fa": "پیش‌نویس مقالهٔ «گراف به‌مثابه باغ»",
+        "en": "Working paper: “The Graph as a Garden”"
+      },
+      "organization": {
+        "fa": "استودیوی سنتز",
+        "en": "Synthesis Studio"
+      },
+      "year": {
+        "fa": "۲۰۲۶",
+        "en": "2026"
+      },
+      "summary": {
+        "fa": "تدوین نخستین مقالهٔ کاری دربارهٔ رابطهٔ چگالی پیوند، بلوغ یادداشت و شکل‌گیری استدلال.",
+        "en": "Developing a first working paper on the relationship between link density, note maturity, and the formation of an argument."
+      },
+      "status": "In progress"
+    },
+    {
+      "id": "ach-bilingual",
+      "title": {
+        "fa": "تمرین نوشتار و سنتز دوزبانه",
+        "en": "Bilingual writing and synthesis practice"
+      },
+      "organization": {
+        "fa": "پژوهش مستقل",
+        "en": "Independent research"
+      },
+      "year": {
+        "fa": "۲۰۲۵ — اکنون",
+        "en": "2025 — present"
+      },
+      "summary": {
+        "fa": "نوشتن یادداشت‌های اصیل به فارسی و انگلیسی و ترجمهٔ استدلال‌ها میان دو زبان، بدون از دست دادن دقت مفهومی.",
+        "en": "Writing original notes in Persian and English and carrying arguments between both languages without losing conceptual precision."
+      },
+      "status": "Ongoing"
+    }
+  ],
+  "skills": [
+    {
+      "id": "skill-algorithmic",
+      "name": "Algorithmic Thinking",
+      "nameFa": "تفکر الگوریتمی",
+      "category": "core",
+      "level": "Advanced",
+      "levelFa": {
+        "fa": "پیشرفته",
+        "en": "Advanced"
+      },
+      "value": 84,
+      "note": {
+        "fa": "تجزیهٔ مسئله، تحلیل پیچیدگی و طرح استدلال صوری",
+        "en": "Problem decomposition, complexity analysis, and proof sketches"
+      }
+    },
+    {
+      "id": "skill-python",
+      "name": "Python",
+      "nameFa": "پایتون",
+      "category": "core",
+      "level": "Advanced",
+      "levelFa": {
+        "fa": "پیشرفته",
+        "en": "Advanced"
+      },
+      "value": 82,
+      "note": {
+        "fa": "اسکریپت‌نویسی، پردازش داده و نمونه‌سازی سریع",
+        "en": "Scripting, data workflows, and rapid prototyping"
+      }
+    },
+    {
+      "id": "skill-cpp",
+      "name": "C++",
+      "nameFa": "سی‌پلاس‌پلاس",
+      "category": "core",
+      "level": "Working",
+      "levelFa": {
+        "fa": "کاری",
+        "en": "Working"
+      },
+      "value": 68,
+      "note": {
+        "fa": "الگوریتم‌ها، مدیریت حافظه و تمرین حل مسئله",
+        "en": "Algorithms, memory model, and problem-solving practice"
+      }
+    },
+    {
+      "id": "skill-ai",
+      "name": "AI / Machine Learning",
+      "nameFa": "هوش مصنوعی / یادگیری ماشین",
+      "category": "core",
+      "level": "Foundational",
+      "levelFa": {
+        "fa": "بنیادین",
+        "en": "Foundational"
+      },
+      "value": 58,
+      "note": {
+        "fa": "مبانی، ارزیابی مدل و کاربرد مسئولانه",
+        "en": "Foundations, model evaluation, and responsible use"
+      }
+    },
+    {
+      "id": "skill-synthesis",
+      "name": "Research & Synthesis",
+      "nameFa": "پژوهش و سنتز",
+      "category": "research",
+      "level": "Working",
+      "levelFa": {
+        "fa": "کاری",
+        "en": "Working"
+      },
+      "value": 74,
+      "note": {
+        "fa": "پیونددهی منابع، پرسش‌سازی و ساخت طرح مقاله",
+        "en": "Connecting sources, forming questions, and building paper outlines"
+      }
+    },
+    {
+      "id": "skill-writing",
+      "name": "Analytical Writing",
+      "nameFa": "نوشتار تحلیلی",
+      "category": "research",
+      "level": "Working",
+      "levelFa": {
+        "fa": "کاری",
+        "en": "Working"
+      },
+      "value": 71,
+      "note": {
+        "fa": "خلاصه‌سازی، استدلال و ویرایش ساختاری",
+        "en": "Abstraction, argument, and structural editing"
+      }
+    },
+    {
+      "id": "skill-persian",
+      "name": "Persian",
+      "nameFa": "فارسی",
+      "category": "languages",
+      "level": "Native",
+      "levelFa": {
+        "fa": "زبان مادری",
+        "en": "Native"
+      },
+      "value": 100,
+      "note": {
+        "fa": "خوانش ادبی، نوشتار تحلیلی و ویرایش",
+        "en": "Literary reading, analytical writing, and editing"
+      }
+    },
+    {
+      "id": "skill-english",
+      "name": "English",
+      "nameFa": "انگلیسی",
+      "category": "languages",
+      "level": "Working",
+      "levelFa": {
+        "fa": "کاری",
+        "en": "Working"
+      },
+      "value": 78,
+      "note": {
+        "fa": "خوانش آکادمیک و نگارش پژوهشی",
+        "en": "Academic reading and research writing"
+      }
+    },
+    {
+      "id": "skill-git",
+      "name": "Git & Linux Workflow",
+      "nameFa": "گیت و محیط لینوکس",
+      "category": "systems",
+      "level": "Working",
+      "levelFa": {
+        "fa": "کاری",
+        "en": "Working"
+      },
+      "value": 64,
+      "note": {
+        "fa": "نسخه‌بندی، خط فرمان و مستندسازی تغییرات",
+        "en": "Version control, command line, and change documentation"
+      }
+    }
+  ],
+  "coursework": [
+    {
+      "id": "course-dsa",
+      "code": "CORE-01",
+      "title": {
+        "fa": "ساختار داده و الگوریتم‌ها",
+        "en": "Data Structures & Algorithms"
+      },
+      "track": {
+        "fa": "بنیان‌ها",
+        "en": "Foundations"
+      },
+      "year": {
+        "fa": "دورهٔ جاری",
+        "en": "Current cycle"
+      },
+      "status": "Core track",
+      "topics": ["Complexity", "Trees", "Graphs", "Dynamic Programming"]
+    },
+    {
+      "id": "course-discrete",
+      "code": "CORE-02",
+      "title": {
+        "fa": "ریاضیات گسسته",
+        "en": "Discrete Mathematics"
+      },
+      "track": {
+        "fa": "بنیان‌ها",
+        "en": "Foundations"
+      },
+      "year": {
+        "fa": "دورهٔ جاری",
+        "en": "Current cycle"
+      },
+      "status": "Core track",
+      "topics": ["Logic", "Sets", "Proofs", "Combinatorics"]
+    },
+    {
+      "id": "course-oop",
+      "code": "CORE-03",
+      "title": {
+        "fa": "برنامه‌نویسی شی‌گرا",
+        "en": "Object-Oriented Programming"
+      },
+      "track": {
+        "fa": "سیستم‌ها",
+        "en": "Systems"
+      },
+      "year": {
+        "fa": "دورهٔ جاری",
+        "en": "Current cycle"
+      },
+      "status": "Core track",
+      "topics": ["C++", "Abstraction", "Memory", "Design"]
+    },
+    {
+      "id": "course-ai",
+      "code": "FOCUS-01",
+      "title": {
+        "fa": "مبانی هوش مصنوعی",
+        "en": "Foundations of Artificial Intelligence"
+      },
+      "track": {
+        "fa": "هوش مصنوعی",
+        "en": "AI"
+      },
+      "year": {
+        "fa": "دورهٔ جاری",
+        "en": "Current cycle"
+      },
+      "status": "Focus track",
+      "topics": ["Search", "Learning", "Evaluation", "Ethics"]
+    },
+    {
+      "id": "course-linalg",
+      "code": "FOCUS-02",
+      "title": {
+        "fa": "جبر خطی و احتمال",
+        "en": "Linear Algebra & Probability"
+      },
+      "track": {
+        "fa": "بنیان‌ها",
+        "en": "Foundations"
+      },
+      "year": {
+        "fa": "دورهٔ جاری",
+        "en": "Current cycle"
+      },
+      "status": "Core track",
+      "topics": ["Vectors", "Matrices", "Distributions", "Inference"]
+    },
+    {
+      "id": "course-databases",
+      "code": "NEXT-01",
+      "title": {
+        "fa": "پایگاه داده و سیستم‌های اطلاعاتی",
+        "en": "Databases & Information Systems"
+      },
+      "track": {
+        "fa": "سیستم‌ها",
+        "en": "Systems"
+      },
+      "year": {
+        "fa": "دورهٔ بعدی",
+        "en": "Next cycle"
+      },
+      "status": "Planned",
+      "topics": ["Data modeling", "SQL", "Indexes", "Retrieval"]
+    }
+  ]
+}

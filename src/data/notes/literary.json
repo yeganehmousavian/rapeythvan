@@ -1,0 +1,63 @@
+[
+  {
+    "id": "lit-mirror",
+    "title": {
+      "fa": "آینهٔ غیرقابل‌اعتماد: راوی اول‌شخص به‌مثابه حسگری خطادار",
+      "en": "The Unreliable Mirror: First-Person Narration as a Faulty Sensor"
+    },
+    "excerpt": {
+      "fa": "راوی اول‌شخص پنجره نیست؛ ابزاری است با نویز و نقطهٔ کور. اگر خطای حسگر را جدی بگیریم، شخصیت و پیرنگ هم‌زمان عوض می‌شوند.",
+      "en": "A first-person narrator is not a window; it is an instrument with noise and blind spots. Take the error seriously and character and plot both change."
+    },
+    "claim": {
+      "fa": "روایت اول‌شخص پنجرهٔ شفاف نیست؛ حسگری نویزی است که نقطه‌های کورش بخشی از پیرنگ‌اند.",
+      "en": "First-person narration is not a clear window; it is a noisy sensor whose blind spots are part of the plot."
+    },
+    "body": {
+      "fa": "وقتی می‌گوییم داستانی «از زبان من» روایت می‌شود، معمولاً تصور می‌کنیم به درون ذهن شخصیت راه پیدا کرده‌ایم. اما هر راوی اول‌شخص فقط چیزهایی را می‌گوید که توان دیدنشان را دارد. او انتخاب می‌کند، فراموش می‌کند، توجیه می‌کند و گاهی خودش را گول می‌زند.\n\nاگر راوی را مثل یک حسگر بخوانیم، سه پرسش تازه شکل می‌گیرد: چه چیزی را ثبت می‌کند؟ چه چیزی را از قلم می‌اندازد؟ و این خطا چگونه بر قضاوت خواننده اثر می‌گذارد؟ در این نگاه، تناقض‌های روایت دیگر نقص نیستند؛ داده‌اند.\n\nوقتی راوی از یک اتفاق مهم با جزئیات کم و از یک صحنهٔ بی‌اهمیت با جزئیات زیاد می‌گوید، شاید با «خطای توجه» روبه‌رو باشیم. خوانش نزدیک می‌تواند این الگو را پیدا کند و پرسش اخلاقی را پیش بکشد: ما تا کجا به صدای راوی اعتماد می‌کنیم و چرا؟",
+      "en": "When we say a story is told “in my voice,” we usually assume we have entered a character's mind. But a first-person narrator reports only what they are able to see. They select, forget, justify, and sometimes deceive themselves.\n\nIf we read the narrator as a sensor, three new questions appear: What does it record? What does it leave out? And how does that error shape the reader's judgment? In this view, contradictions in the narration are not flaws; they are data.\n\nWhen a narrator gives few details about a major event and many about a trivial scene, we may be looking at an attention error. Close reading can find that pattern and raise the ethical question: how far do we trust the narrator's voice, and why?"
+    },
+    "collection": "literary",
+    "maturity": "seedling",
+    "tags": [
+      { "fa": "روایت‌شناسی", "en": "Narratology" },
+      { "fa": "خوانش نزدیک", "en": "Close reading" }
+    ],
+    "createdAt": "2026-10-04",
+    "updatedAt": "2026-11-18",
+    "readMinutes": 3,
+    "status": "published",
+    "links": ["phi-attention", "lit-novel-archive"]
+  },
+  {
+    "id": "lit-novel-archive",
+    "title": {
+      "fa": "رمان به‌مثابه آرشیو: آنچه داستان نگه می‌دارد و تاریخ فراموش می‌کند",
+      "en": "The Novel as Archive: What Fiction Keeps That History Drops"
+    },
+    "excerpt": {
+      "fa": "رمان فقط دربارهٔ گذشته نیست؛ شکل داستانی شیوه‌ای برای نگهداری چیزهایی است که سند رسمی دور می‌ریزد: صداهای حاشیه‌ای، عادت‌ها و تردیدها.",
+      "en": "The novel is not only about the past. Its form preserves what official records discard: marginal voices, habits, and uncertainties."
+    },
+    "claim": {
+      "fa": "رمان شکل داستانی، شیوه‌ای برای نگهداری چیزهایی است که سند رسمی دور می‌ریزد.",
+      "en": "The novel's form is a way of keeping what the official record discards."
+    },
+    "body": {
+      "fa": "تاریخ رسمی معمولاً از رویدادهای بزرگ، تصمیم‌ها و نام‌ها نگه‌داری می‌کند. رمان اما چیزهای دیگری را حفظ می‌کند: لحن یک گفت‌وگو در آشپزخانه، تردیدی که هرگز به تصمیم نرسید و صدای کسی که در سند نیامده است. به همین دلیل، رمان را می‌توان یک آرشیو موازی خواند.\n\nاین آرشیو بی‌طرف نیست. نویسنده انتخاب می‌کند و ویرایش می‌کند، درست مثل بایگان. اما همین انتخاب‌ها نشان می‌دهند یک دوره چه چیزی را قابل گفتن می‌دانسته و چه چیزی را نه. از دل رمان می‌توان پرسید: چه صداهایی اجازهٔ ورود به تاریخ رسمی را پیدا نکردند؟\n\nخواندن رمان در کنار سند تاریخی، نه جای تاریخ را می‌گیرد و نه آن را اثبات می‌کند. کاری که می‌کند ساختن یک زاویهٔ دید دوم است؛ جایی که واقعیتِ ثبت‌شده و تجربهٔ زیسته‌شده کنار هم دیده می‌شوند.",
+      "en": "Official history tends to keep major events, decisions, and names. The novel preserves other things: the tone of a kitchen conversation, a doubt that never became a decision, and the voice of someone absent from the record. For that reason, a novel can be read as a parallel archive.\n\nThis archive is not neutral. The writer selects and edits, much like an archivist. But those choices reveal what a period considered sayable and what it did not. The novel lets us ask: which voices never made it into official history?\n\nReading a novel beside a historical document does not replace or prove history. It builds a second angle of vision where the recorded fact and the lived experience can be seen together."
+    },
+    "collection": "literary",
+    "maturity": "evergreen",
+    "tags": [
+      { "fa": "آرشیو", "en": "Archive" },
+      { "fa": "نظریهٔ رمان", "en": "Novel theory" },
+      { "fa": "حافظه", "en": "Memory" }
+    ],
+    "createdAt": "2026-08-21",
+    "updatedAt": "2026-12-02",
+    "readMinutes": 3,
+    "status": "published",
+    "links": ["hist-forgetting", "phi-attention"]
+  }
+]

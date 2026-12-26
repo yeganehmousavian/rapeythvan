@@ -1,0 +1,64 @@
+[
+  {
+    "id": "insp-questions",
+    "title": {
+      "fa": "انتظام پرسش‌های خوب",
+      "en": "The Discipline of Good Questions"
+    },
+    "excerpt": {
+      "fa": "پرسش خوب پاسخ را محدود نمی‌کند؛ فضایی می‌سازد که پاسخ‌های ممکن در آن قابل مقایسه شوند. پرسیدن هم مثل نوشتن تمرین می‌خواهد.",
+      "en": "A good question does not narrow the answer; it builds a space where possible answers can be compared. Asking, like writing, takes practice."
+    },
+    "claim": {
+      "fa": "پرسش خوب پاسخ را محدود نمی‌کند؛ فضایی می‌سازد که پاسخ‌های ممکن در آن قابل مقایسه شوند.",
+      "en": "A good question does not narrow the answer; it creates a space where possible answers can be compared."
+    },
+    "body": {
+      "fa": "بیشتر ما یاد گرفته‌ایم پاسخ‌های درست بدهیم، اما کمتر دربارهٔ شکلِ پرسش فکر کرده‌ایم. پرسش بد معمولاً یا آن‌قدر کلی است که هیچ چیز را رد نمی‌کند، یا آن‌قدر باریک است که پاسخ را از قبل داخل خودش پنهان کرده است. پرسش خوب میان این دو حرکت می‌کند.\n\nبرای آزمودن یک پرسش، سه چیز را بررسی می‌کنم. اول: اگر پاسخش «بله» یا «خیر» باشد، چه چیزی عوض می‌شود؟ دوم: چه کسی می‌تواند با این پرسش مخالفت کند؟ سوم: آیا از دل آن، پرسش کوچک‌تری بیرون می‌آید که همین امروز بتوان رویش کار کرد؟\n\nپرسش‌ها را در دفتر ثبت می‌کنم، نه برای این‌که جوابشان را پیدا کنم، بلکه برای دیدن الگوهایی که مدام برمی‌گردند. بعضی پرسش‌ها با یک یادداشت تمام می‌شوند؛ بعضی سال‌ها می‌مانند و همین ماندن، نشانهٔ آن است که یک پروژهٔ واقعی از دلشان شروع خواهد شد.",
+      "en": "Most of us are trained to give correct answers, but we rarely think about the shape of a question. A bad question is either so broad that nothing could count against it, or so narrow that the answer is already hidden inside it. A good question moves between these two.\n\nTo test a question, I check three things. First: if the answer is yes or no, what changes? Second: who could disagree with this question? Third: does a smaller question fall out of it that I can work on today?\n\nI keep questions in a registry, not to find their answers but to notice the patterns that keep returning. Some questions end with a single note. Others stay for years, and that persistence is a sign that a real project will eventually begin."
+    },
+    "collection": "inspirational",
+    "maturity": "evergreen",
+    "tags": [
+      { "fa": "روش", "en": "Method" },
+      { "fa": "پرسش‌گری", "en": "Inquiry" },
+      { "fa": "پژوهش", "en": "Research" }
+    ],
+    "createdAt": "2026-06-19",
+    "updatedAt": "2026-11-29",
+    "readMinutes": 2,
+    "status": "published",
+    "links": ["insp-slow-work", "prog-graph"]
+  },
+  {
+    "id": "insp-slow-work",
+    "title": {
+      "fa": "کار کند: نوشتن به‌مثابه زیرساخت فکر",
+      "en": "Slow Work: Writing as Infrastructure for Thought"
+    },
+    "excerpt": {
+      "fa": "نوشتن گزارشِ فکرِ تمام‌شده نیست؛ خودش زیرساختی است که فکر را ممکن می‌کند. بعضی ایده‌ها فقط با دست‌خطِ کند شکل می‌گیرند.",
+      "en": "Writing does not report a finished thought; it is the infrastructure that makes thought possible. Some ideas only take shape at the speed of a slow hand."
+    },
+    "claim": {
+      "fa": "نوشتن گزارشِ فکرِ تمام‌شده نیست؛ خودش زیرساختی است که فکر را ممکن می‌کند.",
+      "en": "Writing is not a report on finished thought; it is infrastructure that makes thought possible."
+    },
+    "body": {
+      "fa": "وقتی کسی می‌گوید «اول فکر می‌کنم، بعد می‌نویسم»، تصور می‌کند فکر چیزی است که پیش از زبان آماده شده. اما تجربهٔ نوشتن چیز دیگری نشان می‌دهد: جمله‌ها که جلو می‌روند، ایده هم عوض می‌شود. گاهی تا یک پاراگراف را نمی‌نویسیم، نمی‌فهمیم چه فکر می‌کرده‌ایم.\n\nبه همین دلیل، کار کند را دوست دارم. نه کندی به‌معنای تعویق، بلکه سرعتی که به جمله اجازه می‌دهد درست شود. در این سرعت، می‌توان یک کلمه را ده بار عوض کرد تا دقیقاً همان چیزی شود که منظورمان است. این وسواس شاید بی‌فایده به نظر برسد، اما همان‌جاست که دقت شکل می‌گیرد.\n\nنوشتن روزانه، حتی چند خط، مثل گذاشتن ریل است. فردا لازم نیست از صفر شروع کنیم؛ از همان‌جایی ادامه می‌دهیم که دیروز دستمان ایستاده بود.",
+      "en": "When someone says “I think first, then I write,” they imagine thought as something prepared before language. But the experience of writing shows otherwise: as sentences move forward, the idea changes too. Sometimes we do not know what we think until we finish a paragraph.\n\nThat is why I value slow work. Not slowness as delay, but a speed that lets a sentence be corrected. At that speed, one word can be changed ten times until it means exactly what we intend. This care may look wasteful, but precision takes shape there.\n\nWriting every day, even a few lines, lays down a track. Tomorrow we do not start from zero; we continue where our hand stopped yesterday."
+    },
+    "collection": "inspirational",
+    "maturity": "seed",
+    "tags": [
+      { "fa": "نوشتن", "en": "Writing" },
+      { "fa": "شکیبایی", "en": "Patience" },
+      { "fa": "فرایند", "en": "Process" }
+    ],
+    "createdAt": "2026-11-24",
+    "updatedAt": "2026-12-01",
+    "readMinutes": 2,
+    "status": "published",
+    "links": ["phi-attention", "insp-questions"]
+  }
+]

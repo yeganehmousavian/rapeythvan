@@ -1,0 +1,86 @@
+[
+  {
+    "id": "crit-arrival",
+    "title": { "fa": "ورود (Arrival)", "en": "Arrival" },
+    "creator": "Denis Villeneuve",
+    "year": "2016",
+    "kind": "film",
+    "rating": 4.5,
+    "status": "published",
+    "lenses": [
+      { "fa": "زبان‌شناسی", "en": "Linguistics" },
+      { "fa": "زمان غیرخطی", "en": "Non-linear time" },
+      { "fa": "اقتباس", "en": "Adaptation" }
+    ],
+    "verdict": {
+      "fa": "علمی‌تخیلی‌ای که فناوری مرکزی‌اش دستور زبان است.",
+      "en": "Science fiction whose central technology is grammar."
+    },
+    "analysis": {
+      "fa": "فیلم با یک ایدهٔ ساده شروع می‌کند: اگر زبانی بیاموزیم که زمان را خطی نمی‌بیند، خودِ ما چطور تغییر می‌کنیم؟ فیلم به‌جای توضیح این فرض، آن را در ساختار روایتش اجرا می‌کند؛ فلاش‌بک‌ها در ابتدا گمراه‌کننده‌اند و بعد معنایشان عوض می‌شود.\n\nقوت اصلی فیلم همین است که زبان‌شناسی را به اکشن تبدیل می‌کند: هر جلسهٔ رمزگشایی مثل یک صحنهٔ تعقیب هیجان دارد. ضعفش جاهایی است که احساسات خانوادگی را بیش از حد توضیح می‌دهد؛ اما ایدهٔ مرکزی آن‌قدر قوی است که فیلم را نگه دارد.",
+      "en": "The film starts with a simple idea: if we learned a language that does not see time as linear, how would we change? Instead of explaining this premise, the film performs it in its narrative structure; the flashbacks first mislead us, then change meaning.\n\nThe film's main strength is that it turns linguistics into action: every decoding session has the tension of a chase scene. It weakens when it over-explains the family emotions, but the central idea is strong enough to hold the film together."
+    },
+    "takeaways": [
+      { "fa": "زبان فقط ابزار توصیف نیست؛ شکل ادراک را تغییر می‌دهد.", "en": "Language is not only a tool of description; it changes the shape of perception." },
+      { "fa": "زمان غیرخطی وقتی با روایت اجرا شود، از ترفند به تجربه تبدیل می‌شود.", "en": "Non-linear time becomes an experience, not a trick, when narrative performs it." },
+      { "fa": "ارتباط با بیگانه پیش از هر چیز مسئلهٔ ترجمه است.", "en": "Contact with the other is first of all a problem of translation." }
+    ],
+    "noteIds": ["lit-novel-archive", "prog-compression"]
+  },
+  {
+    "id": "crit-stalker",
+    "title": { "fa": "استاکر (Stalker)", "en": "Stalker" },
+    "creator": "Andrei Tarkovsky",
+    "year": "1979",
+    "kind": "film",
+    "rating": 4.5,
+    "status": "published",
+    "lenses": [
+      { "fa": "سینمای کند", "en": "Slow cinema" },
+      { "fa": "میل", "en": "Desire" },
+      { "fa": "ایمان و شک", "en": "Faith & doubt" }
+    ],
+    "verdict": {
+      "fa": "اتاق هیچ نمی‌بخشد؛ سفر خودش استدلال است.",
+      "en": "The Room grants nothing; the journey is the argument."
+    },
+    "analysis": {
+      "fa": "سه مرد به منطقه‌ای می‌روند که در آن اتاقی آرزوها را برآورده می‌کند. فیلم دربارهٔ اتاق نیست؛ دربارهٔ ترس از مواجهه با میل خودمان است. هر کدام از شخصیت‌ها به نوعی از دانستنِ خواستهٔ واقعی‌اش فرار می‌کند.\n\nکندی فیلم تزئین نیست. زمانِ طولانیِ پلان‌ها شرایطی می‌سازد که تماشاگر مثل شخصیت‌ها منتظر بماند، حوصله‌اش سر برود و بعد شروع کند به فکر کردن. وقتی اتاق بالاخره نزدیک می‌شود، تنش از اکشن به درون منتقل شده است.",
+      "en": "Three men travel to a Zone where a Room grants wishes. The film is not about the Room; it is about the fear of facing our own desire. Each character avoids, in some way, knowing what they truly want.\n\nThe slowness is not decoration. The long takes create conditions in which the viewer waits like the characters, grows restless, and then begins to think. By the time the Room is near, the tension has moved from action to the interior."
+    },
+    "takeaways": [
+      { "fa": "آرزو وقتی قابل تحقق شود، ماهیتش عوض می‌شود.", "en": "A wish changes its nature once it becomes fulfillable." },
+      { "fa": "کندی در سینما می‌تواند شرط شنیدن باشد، نه ضعف ریتم.", "en": "Slowness in cinema can be a condition for listening, not a failure of rhythm." },
+      { "fa": "علم و ایمان در فیلم پاسخ نمی‌گیرند؛ کنار هم می‌مانند.", "en": "Science and faith get no answer in the film; they remain side by side." }
+    ],
+    "noteIds": ["insp-slow-work", "insp-questions"]
+  },
+  {
+    "id": "crit-ex-machina",
+    "title": { "fa": "اگزماشینا (Ex Machina)", "en": "Ex Machina" },
+    "creator": "Alex Garland",
+    "year": "2014",
+    "kind": "film",
+    "rating": 4,
+    "status": "published",
+    "lenses": [
+      { "fa": "اخلاق هوش مصنوعی", "en": "AI ethics" },
+      { "fa": "آزمون تورینگ", "en": "Turing test" },
+      { "fa": "کنترل", "en": "Control" }
+    ],
+    "verdict": {
+      "fa": "می‌پرسد آیا می‌توان هوش را آزمود، بی‌آن‌که بپرسیم آزمون از آنِ کیست.",
+      "en": "It asks whether intelligence can be tested without asking who owns the test."
+    },
+    "analysis": {
+      "fa": "فیلم یک آزمایشگاه شیشه‌ای می‌سازد که در آن همه‌چیز دیده می‌شود و هیچ‌چیز شفاف نیست. کالب قرار است هوش آوا را بسنجد، اما خودِ او هم بخشی از آزمایش است. دوربین‌های مداربسته و اتاق‌های شیشه‌ای نشان می‌دهند که نظارت همیشه یک‌طرفه نیست.\n\nپرسش فیلم از «آیا آوا آگاه است؟» فراتر می‌رود و به «آیا آوا آزاد است؟» می‌رسد. آوا برای عبور از آزمون باید همان چیزی را نشان دهد که آزمون‌گر انتظار دارد؛ و همین، مرز میان اندازه‌گیری و بازی را مبهم می‌کند.",
+      "en": "The film builds a glass laboratory where everything is visible and nothing is transparent. Caleb is meant to evaluate Ava's intelligence, but he is also part of the experiment. Surveillance cameras and glass rooms show that watching is never one-way.\n\nThe film moves beyond “Is Ava conscious?” to “Is Ava free?” To pass the test, Ava must display what the tester expects; this blurs the line between measurement and game."
+    },
+    "takeaways": [
+      { "fa": "آزمون هوش وقتی به قدرت گره بخورد، بی‌طرف نیست.", "en": "An intelligence test tied to power is never neutral." },
+      { "fa": "نظارت می‌تواند ابزار کنترل باشد، اما خودش هم بازی‌پذیر است.", "en": "Surveillance can be a tool of control, but it is also open to play." },
+      { "fa": "طراحی یک سیستم، همیشه طراحی روابط قدرت است.", "en": "Designing a system is always designing relations of power." }
+    ],
+    "noteIds": ["phi-melancholy", "insp-questions"]
+  }
+]

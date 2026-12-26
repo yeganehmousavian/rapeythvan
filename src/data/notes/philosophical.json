@@ -1,0 +1,94 @@
+[
+  {
+    "id": "phi-attention",
+    "title": {
+      "fa": "اقتصاد توجه و اخلاقِ نگاه‌کردن",
+      "en": "The Economy of Attention and the Ethics of Looking"
+    },
+    "excerpt": {
+      "fa": "توجه کمیاب‌ترین منبع امروز است. پرسش اخلاقی این است: چه چیزی شایستهٔ آن است که به آن نگاه کنیم و چه چیزی فقط توجه ما را می‌فروشد؟",
+      "en": "Attention is today's scarcest resource. The ethical question is: what deserves to be looked at, and what merely sells our looking?"
+    },
+    "claim": {
+      "fa": "در اقتصاد توجه، ارزش نه در اطلاعات بلکه در توانِ ماندن روی یک چیز است؛ و این توان یک فضیلت اخلاقی است.",
+      "en": "In an attention economy, value lies not in information but in the capacity to stay with one thing — and that capacity is an ethical virtue."
+    },
+    "body": {
+      "fa": "ما عادت کرده‌ایم کمبود را در چیزهایی مثل زمان، پول یا انرژی ببینیم. اما امروز توجه کمیاب‌تر از هر سه است. هر اعلان، هر تیتر و هر ویدئوی کوتاه برای گرفتن چند ثانیه از نگاه ما طراحی شده است. در چنین وضعی، «نگاه‌کردن» دیگر یک عمل خنثی نیست؛ یک انتخاب است.\n\nپرسش اخلاقی این است: چه چیزی شایستهٔ توجه است؟ اگر توجه ما به یک موضوع، آن موضوع را مهم‌تر نشان می‌دهد، آن‌گاه ما فقط مصرف‌کننده نیستیم؛ داریم واقعیت را وزن می‌کنیم. تکرار یک ترس در فید خبری، آن را بزرگ‌تر از یک بحران ساختاری نشان می‌دهد، حتی وقتی آمار چیز دیگری بگوید.\n\nنوشتن یادداشت یکی از راه‌های پس‌گرفتن توجه است. وقتی چیزی را با جمله‌های خودمان می‌نویسیم، مجبور می‌شویم بپرسیم: دقیقاً چه چیزی را دیده‌ام و چه چیزی را فقط تکرار می‌کنم؟ شاید مقاومت در برابر اقتصاد توجه از همین‌جا شروع شود: با ماندن روی یک صفحه، به‌جای عبور از صد صفحه.",
+      "en": "We are used to seeing scarcity in time, money, or energy. Today attention is scarcer than all three. Every notification, headline, and short video is designed to capture a few seconds of our gaze. In this condition, looking is no longer a neutral act; it is a choice.\n\nThe ethical question is: what deserves attention? If our attention makes something appear more important, then we are not mere consumers; we are weighing reality. Repeating a fear in a news feed makes it look larger than a structural crisis, even when the numbers say otherwise.\n\nWriting a note is one way to take attention back. When we write something in our own sentences, we must ask: what exactly have I seen, and what am I only repeating? Resistance to the attention economy may begin here — by staying with one page instead of skimming a hundred."
+    },
+    "collection": "philosophical",
+    "maturity": "evergreen",
+    "tags": [
+      { "fa": "توجه", "en": "Attention" },
+      { "fa": "اخلاق", "en": "Ethics" },
+      { "fa": "رسانه", "en": "Media" }
+    ],
+    "createdAt": "2026-07-12",
+    "updatedAt": "2026-12-08",
+    "readMinutes": 3,
+    "status": "published",
+    "links": ["lit-mirror", "insp-slow-work", "prog-compression"]
+  },
+  {
+    "id": "phi-melancholy",
+    "title": {
+      "fa": "مالیخولیای الگوریتمی: وقتی ماشین خوب پیش‌بینی می‌کند و بد می‌فهمد",
+      "en": "Algorithmic Melancholy: When a Machine Predicts Well and Understands Poorly"
+    },
+    "excerpt": {
+      "fa": "دقت پیش‌بینی را با فهم اشتباه نگیریم. خطر اصلی جایی است که خروجی یک سیستم را به‌جای قضاوت خودمان می‌نشانیم.",
+      "en": "Do not confuse predictive accuracy with understanding. The real danger is putting a system's output where our own judgment should be."
+    },
+    "claim": {
+      "fa": "پیش‌بینی دقیق با فهم برابر نیست؛ خطر اصلی وقتی است که سیستم را به‌جای فهم، جایگزین قضاوت کنیم.",
+      "en": "Accurate prediction is not understanding; the main danger is accepting a system as a substitute for judgment."
+    },
+    "body": {
+      "fa": "یک مدل می‌تواند احتمال بارش را درست پیش‌بینی کند بدون آن‌که چیزی از ابر بداند. این نکتهٔ ساده در بحث هوش مصنوعی معمولاً گم می‌شود، چون ما به‌سرعت از «عملکرد خوب» به «فهمیدن» می‌رسیم. اما فاصلهٔ این دو، همان جایی است که خطا زندگی می‌کند.\n\nوقتی سیستمی نمی‌فهمد چرا الگویی را پیدا کرده، نمی‌تواند بگوید چه زمانی آن الگو دیگر برقرار نیست. این شبیه مالیخولیای انسان است: تکرار یک فکر بدون توان جدا شدن از آن. ماشین هم می‌تواند در الگوی خودش زندانی شود، فقط سریع‌تر و در مقیاسی بزرگ‌تر.\n\nراه‌حل نه کنار گذاشتن مدل‌هاست و نه اعتماد کور به آن‌ها. راه‌حل، نگه داشتن انسان در جایگاه پرسشگر است: چه داده‌ای ندیدیم؟ چه کسی از این پیش‌بینی سود می‌برد؟ و اگر مدل اشتباه کند، چه چیزی از دست می‌رود؟",
+      "en": "A model can predict rain correctly without knowing anything about clouds. This simple point gets lost in AI debates because we move quickly from “good performance” to “understanding.” The gap between them is where error lives.\n\nWhen a system does not understand why it found a pattern, it cannot say when that pattern will stop holding. This resembles human melancholy: repeating a thought without the ability to step away from it. A machine can also be trapped in its own pattern, only faster and at a larger scale.\n\nThe answer is neither to reject models nor to trust them blindly. The answer is to keep a human in the role of the questioner: What data did we not see? Who benefits from this prediction? And if the model is wrong, what is lost?"
+    },
+    "collection": "philosophical",
+    "maturity": "seedling",
+    "tags": [
+      { "fa": "هوش مصنوعی", "en": "AI" },
+      { "fa": "پیش‌بینی", "en": "Prediction" },
+      { "fa": "قضاوت", "en": "Judgment" }
+    ],
+    "createdAt": "2026-11-02",
+    "updatedAt": "2026-12-14",
+    "readMinutes": 3,
+    "status": "published",
+    "links": ["prog-compression", "phi-attention"]
+  },
+  {
+    "id": "phi-private-ai",
+    "title": {
+      "fa": "یادداشت خصوصی: هوش مصنوعی و مرزهای دانستن",
+      "en": "Private Note: AI and the Limits of Knowing"
+    },
+    "excerpt": {
+      "fa": "یادداشت خام دربارهٔ تفاوت میان دانستن، پیش‌بینی و تصمیم‌گیری. هنوز منتشر نشده است.",
+      "en": "A raw note on the difference between knowing, predicting, and deciding. Not published yet."
+    },
+    "claim": {
+      "fa": "سیستمی که می‌داند چه چیزی را نمی‌داند، از سیستمی که همیشه پاسخ دارد قابل‌اعتمادتر است.",
+      "en": "A system that knows what it does not know is more trustworthy than one that always has an answer."
+    },
+    "body": {
+      "fa": "این یادداشت هنوز کامل نیست. باید چند مثال از حوزهٔ پزشکی و ترجمه اضافه شود و نسبت آن با مسئولیت اخلاقی روشن‌تر شود.\n\nپرسش اصلی: آیا می‌توان «امتناع از پاسخ» را به‌عنوان یک قابلیت طراحی کرد؟",
+      "en": "This note is not ready. It still needs examples from medicine and translation, and a clearer account of its relation to moral responsibility.\n\nMain question: can refusal to answer be designed as a capability?"
+    },
+    "collection": "philosophical",
+    "maturity": "seed",
+    "tags": [
+      { "fa": "خصوصی", "en": "Private" },
+      { "fa": "معرفت‌شناسی", "en": "Epistemology" }
+    ],
+    "createdAt": "2026-12-20",
+    "updatedAt": "2026-12-22",
+    "readMinutes": 1,
+    "status": "draft",
+    "links": []
+  }
+]

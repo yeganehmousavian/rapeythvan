@@ -1,0 +1,94 @@
+[
+  {
+    "id": "prog-graph",
+    "title": {
+      "fa": "یادداشت به‌مثابه گراف: از پیوند تا استدلال",
+      "en": "Notes as a Graph: From Links to Argument"
+    },
+    "excerpt": {
+      "fa": "ارزش گراف یادداشت در تعداد پیوندها نیست؛ در کیفیت مسیرهایی است که میان ایده‌ها باز می‌کند. پیوند باید یک ادعا باشد، نه فقط یک ارجاع.",
+      "en": "The value of a note graph lies not in link count but in the paths it opens between ideas. A link should make a claim, not just a reference."
+    },
+    "claim": {
+      "fa": "ارزش گراف یادداشت در تعداد پیوندها نیست؛ در کیفیت مسیرهایی است که میان ایده‌ها باز می‌کند.",
+      "en": "The value of a note graph is not in how many links it has, but in the quality of the paths it opens between ideas."
+    },
+    "body": {
+      "fa": "در نگاه اول، گراف یادداشت‌ها شبیه نقشهٔ راه‌هاست: هر یادداشت یک نقطه و هر پیوند یک خط. اما تعداد خط‌ها چیز زیادی نمی‌گوید. یک گراف متراکم می‌تواند پر از پیوندهای بی‌معنا باشد، درست مثل شهری که خیابان‌های زیادش به جایی نمی‌رسند.\n\nپیوند خوب از یک رابطهٔ مشخص می‌گوید: این ایده آن یکی را نقد می‌کند، از آن مثال می‌گیرد یا پرسشی را باز می‌گذارد. وقتی نوع رابطه را می‌دانیم، گراف از یک نقشهٔ ساده به یک استدلال تبدیل می‌شود. برای همین، در یادداشت‌ها فقط لینک نمی‌گذارم؛ در یک جمله می‌نویسم چرا این دو به هم مربوط‌اند.\n\nیادداشت‌های یتیم هم مهم‌اند. آن‌هایی که هیچ‌کس به آن‌ها پیوند نداده، معمولاً یا خیلی تازه‌اند یا هنوز جای خود را در ساختار فکر پیدا نکرده‌اند. بازبینی دوره‌ای همین یتیم‌ها یکی از بهترین راه‌ها برای پیدا کردن شکاف‌های پژوهش است.",
+      "en": "At first glance, a note graph looks like a road map: each note is a point and each link is a line. But the number of lines says little. A dense graph can be full of meaningless links, like a city whose many streets lead nowhere.\n\nA good link states a specific relation: this idea critiques that one, borrows an example from it, or leaves a question open. When we know the kind of relation, the graph becomes an argument rather than a simple map. That is why I do not just add a link; I write one sentence explaining why the two notes belong together.\n\nOrphan notes matter too. Those with no incoming links are usually either very new or still looking for a place in the structure of thought. Periodically reviewing these orphans is one of the best ways to find gaps in a research project."
+    },
+    "collection": "programming",
+    "maturity": "evergreen",
+    "tags": [
+      { "fa": "گراف دانش", "en": "Knowledge graph" },
+      { "fa": "نت‌برداری", "en": "Note-taking" },
+      { "fa": "سنتز", "en": "Synthesis" }
+    ],
+    "createdAt": "2026-05-30",
+    "updatedAt": "2026-12-10",
+    "readMinutes": 3,
+    "status": "published",
+    "links": ["lit-novel-archive", "hist-old-code", "prog-compression", "insp-questions"]
+  },
+  {
+    "id": "prog-compression",
+    "title": {
+      "fa": "فشرده‌سازی معنایی: خلاصه، نه حذف",
+      "en": "Semantic Compression: Summary, Not Deletion"
+    },
+    "excerpt": {
+      "fa": "خلاصه‌سازی خوب حذف جزئیات نیست؛ ساختن بازنمایی‌ای کوچک‌تر است که پرسش‌های اصلی را حفظ می‌کند. چکیده هم یک الگوریتم است.",
+      "en": "Good summarization is not deleting detail; it is building a smaller representation that keeps the main questions alive. An abstract is also an algorithm."
+    },
+    "claim": {
+      "fa": "خلاصه‌سازی خوب حذف جزئیات نیست؛ ساختن بازنمایی‌ای کوچک‌تر است که پرسش‌های اصلی را حفظ می‌کند.",
+      "en": "Good summarization is not deleting details; it is building a smaller representation that preserves the main questions."
+    },
+    "body": {
+      "fa": "در علوم کامپیوتر، فشرده‌سازی یعنی بازنمایی داده با بیت‌های کمتر، به‌طوری‌که بتوانیم بخش عمدهٔ اطلاعات را بازیابی کنیم. خلاصه‌کردن یک متن هم دقیقاً همین است: باید حجم را کم کنیم، بدون آن‌که توان پاسخ‌دادن به پرسش‌های مهم از دست برود.\n\nاما در نوشتن، فشرده‌سازی خوب همیشه کوتاه‌تر کردن جمله‌ها نیست. گاهی یک استعارهٔ درست بیشتر از سه پاراگراف توضیح نگه می‌دارد. گاهی باید یک مثال مفصل را نگه داریم و ده مثال مشابه را حذف کنیم. معیار، تعداد کلمه‌ها نیست؛ میزان حفظ ساختار استدلال است.\n\nوقتی یادداشت‌ها را به چکیده و طرح مقاله تبدیل می‌کنیم، در واقع داریم یک فشرده‌سازی معنایی انجام می‌دهیم. خطر اصلی این است که چکیده آن‌قدر تمیز شود که تنش‌ها و تردیدهای متن اصلی را پاک کند. یک چکیدهٔ صادق باید بگوید کدام پرسش هنوز باز است.",
+      "en": "In computer science, compression means representing data with fewer bits while keeping most of the information recoverable. Summarizing a text is much the same: reduce the volume without losing the ability to answer important questions.\n\nIn writing, however, good compression is not always shorter sentences. Sometimes one precise metaphor holds more than three paragraphs of explanation. Sometimes we should keep one detailed example and cut ten similar ones. The measure is not word count; it is how well the argument's structure survives.\n\nWhen we turn notes into an abstract and a paper outline, we are performing semantic compression. The main risk is that the abstract becomes so clean that it erases the tensions and doubts of the original. An honest abstract should say which question remains open."
+    },
+    "collection": "programming",
+    "maturity": "seedling",
+    "tags": [
+      { "fa": "نظریهٔ اطلاعات", "en": "Information theory" },
+      { "fa": "انتزاع", "en": "Abstraction" },
+      { "fa": "نوشتن", "en": "Writing" }
+    ],
+    "createdAt": "2026-10-27",
+    "updatedAt": "2026-12-16",
+    "readMinutes": 3,
+    "status": "published",
+    "links": ["prog-graph", "phi-attention"]
+  },
+  {
+    "id": "prog-private-roadmap",
+    "title": {
+      "fa": "نقشهٔ راه خصوصی ۱۴۰۵",
+      "en": "Private Roadmap 1405"
+    },
+    "excerpt": {
+      "fa": "فهرست شخصی اولویت‌ها برای ترم بعد. فعلاً فقط برای خودم.",
+      "en": "A personal list of priorities for next term. Private for now."
+    },
+    "claim": {
+      "fa": "اولویت را باید از دل پرسش‌هایی ساخت که رهایم نمی‌کنند، نه از فهرست کارهای دیگران.",
+      "en": "Priorities should come from the questions that will not leave me alone, not from other people's lists."
+    },
+    "body": {
+      "fa": "این یادداشت خصوصی است و در نسخهٔ عمومی نمایش داده نمی‌شود.\n\nموارد اصلی: تکمیل پیش‌نویس مقالهٔ اول، تمرین منظم C++، و بستن بدهی یادداشت‌های دانه.",
+      "en": "This note is private and is hidden from the public view.\n\nMain items: finish the first paper draft, practise C++ regularly, and process the backlog of seed notes."
+    },
+    "collection": "programming",
+    "maturity": "seed",
+    "tags": [
+      { "fa": "خصوصی", "en": "Private" },
+      { "fa": "برنامه‌ریزی", "en": "Planning" }
+    ],
+    "createdAt": "2026-12-21",
+    "updatedAt": "2026-12-23",
+    "readMinutes": 1,
+    "status": "draft",
+    "links": []
+  }
+]

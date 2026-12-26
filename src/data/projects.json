@@ -1,0 +1,134 @@
+[
+  {
+    "id": "prj-synthesis-engine",
+    "title": {
+      "fa": "موتور سنتز",
+      "en": "Synthesis Engine"
+    },
+    "summary": {
+      "fa": "میزکار تبدیل یادداشت به مقاله: انتخاب ایده‌ها، ساخت چکیده، نقشهٔ بخش‌ها و نقشهٔ منابع در یک جریان کاری.",
+      "en": "A note-to-paper workbench: select ideas, then generate an abstract, section outline, and source map in one flow."
+    },
+    "stack": ["TypeScript", "React", "Vite"],
+    "repo": null,
+    "status": "queued",
+    "track": {
+      "fa": "ابزار پژوهش",
+      "en": "Research tooling"
+    },
+    "eta": {
+      "fa": "در صف ساخت",
+      "en": "Queued"
+    }
+  },
+  {
+    "id": "prj-persian-close-reading",
+    "title": {
+      "fa": "آزمایشگاه نزدیک‌خوانی فارسی",
+      "en": "Persian Close-Reading Lab"
+    },
+    "summary": {
+      "fa": "مجموعه‌ای کوچک از ابزارهای پردازش زبان برای قطعه‌قطعه‌کردن، برچسب‌گذاری و مقایسهٔ گذرهای ادبی فارسی.",
+      "en": "A small NLP toolkit for tokenizing, tagging, and comparing Persian literary passages."
+    },
+    "stack": ["Python", "NLP", "Datasets"],
+    "repo": null,
+    "status": "queued",
+    "track": {
+      "fa": "علوم انسانی محاسباتی",
+      "en": "Computational humanities"
+    },
+    "eta": {
+      "fa": "در صف ساخت",
+      "en": "Queued"
+    }
+  },
+  {
+    "id": "prj-algorithm-visual-lab",
+    "title": {
+      "fa": "آزمایشگاه مصور الگوریتم‌ها",
+      "en": "Algorithm Visual Lab"
+    },
+    "summary": {
+      "fa": "توضیح‌های تصویری و گام‌به‌گام برای ساختارهای داده و الگوریتم‌های گراف؛ برای یادگیری، تدریس و دیدنِ فکرکردن.",
+      "en": "Interactive, step-by-step visual explanations for core data structures and graph algorithms."
+    },
+    "stack": ["TypeScript", "Canvas", "SVG"],
+    "repo": null,
+    "status": "queued",
+    "track": {
+      "fa": "آموزش",
+      "en": "Education"
+    },
+    "eta": {
+      "fa": "در صف ساخت",
+      "en": "Queued"
+    }
+  },
+  {
+    "id": "prj-provenance-graph",
+    "title": {
+      "fa": "گراف تبارشناسی کد",
+      "en": "Provenance Graph"
+    },
+    "summary": {
+      "fa": "تحلیل‌گری که تاریخ یک مخزن را مانند یک آرشیو تاریخی می‌خواند: چه کسی، چه چیزی را، کِی و چرا تغییر داد.",
+      "en": "An analyzer that reads repository history as a historical archive: who changed what, when, and why."
+    },
+    "stack": ["Python", "Git", "Graph Analysis"],
+    "repo": null,
+    "status": "queued",
+    "track": {
+      "fa": "باستان‌شناسی نرم‌افزار",
+      "en": "Software archaeology"
+    },
+    "eta": {
+      "fa": "در صف ساخت",
+      "en": "Queued"
+    }
+  },
+  {
+    "id": "prj-reading-telemetry",
+    "title": {
+      "fa": "تله‌متری مطالعه",
+      "en": "Reading Telemetry"
+    },
+    "summary": {
+      "fa": "دفتر مطالعهٔ خصوصی برای پیگیری توجه، بازخوانی و این‌که یک یادداشت چطور از دانه به درخت همیشه‌سبز می‌رسد.",
+      "en": "A private reading log that tracks attention, rereading, and how notes mature over time."
+    },
+    "stack": ["React", "SQLite", "Charts"],
+    "repo": null,
+    "status": "queued",
+    "track": {
+      "fa": "دانش شخصی",
+      "en": "Personal knowledge"
+    },
+    "eta": {
+      "fa": "در صف ساخت",
+      "en": "Queued"
+    }
+  },
+  {
+    "id": "prj-question-registry",
+    "title": {
+      "fa": "دفتر ثبت پرسش‌ها",
+      "en": "Question Registry"
+    },
+    "summary": {
+      "fa": "دفتری جست‌وجوپذیر از پرسش‌های باز پژوهش و یادداشت‌هایی که مدام به آن‌ها برمی‌گردند.",
+      "en": "A searchable ledger of open research questions and the notes that keep returning to them."
+    },
+    "stack": ["TypeScript", "IndexedDB", "Search"],
+    "repo": null,
+    "status": "queued",
+    "track": {
+      "fa": "زیرساخت پژوهش",
+      "en": "Research infrastructure"
+    },
+    "eta": {
+      "fa": "در صف ساخت",
+      "en": "Queued"
+    }
+  }
+]
